@@ -3,7 +3,7 @@ On this page you will find technical and usage details about the project.
 
 # Architecture
 cron-utils has currently two main components: parser and descriptor. 
-Using two components, we keep parsing and description decoupled, giving us more flexibility to handle specific cases and a wide range of crons.
+Using two components, we keep parsing and description decoupled, giving us more flexibility to handle specific cases and a wide range of crons as well as making it extensible.
 
 ## Parser
 A builder pattern is used to define custom parsers. A ParserRegistry is provided, where common parsers are defined (unix, cron4j, quartz). The cron parser is responsible for:
