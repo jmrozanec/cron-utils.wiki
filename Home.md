@@ -8,3 +8,5 @@ Current version allows to
 * parse expressions
 * describe and validate them
 * find last and next execution time
+
+Please open an issues thread for suggestions or new features you want to be included in the project.
