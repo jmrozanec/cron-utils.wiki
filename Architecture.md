@@ -4,7 +4,7 @@ Using two components, we keep parsing and description decoupled, giving us more 
 
 ## Model
 Proposes a model to represent cron information. Main components are:
-* Cron: object representation of a cron expression. Provides means to 
+* Cron: object representation of a cron expression.
 * CronDefinition: represents a cron definition. Amount of fields, their meaning and optional fields can be specified. An instance can be created using a builder pattern.
 
 ## Parser
@@ -17,7 +17,4 @@ A builder pattern is used to define custom parsers. A method is provided to retr
 Describes the result from a parsed cron expression. Considers the object model used for cron expression abstraction to provide a description considering a Locale.
 
 ## Mapper
-Provides means to map cron expressions between different cron formats
-
-## Validator
-Allows to validate if cron expressions match a given pattern.
+Provides means to map cron expressions between different cron formats.
